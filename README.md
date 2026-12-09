@@ -1,6 +1,9 @@
 # Famous Last Words — Entry
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Famous%20Last%20Words%20Before%20Prod%20Breaks-blue)](https://make.fun/c/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![make.fun · u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/iiinaul1025/famous-last-words-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/iiinaul1025/famous-last-words-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+
 
 An entry for the make.fun bounty
 [Famous Last Words Before Prod Breaks](https://make.fun/c/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01):
